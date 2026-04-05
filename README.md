@@ -8,7 +8,7 @@ A simple web app that lets you track daily calorie intake by adding and removing
 - See all foods in a list  
 - Remove food items  
 - Show total calories  
-- Reset day (clear all)  
+- Reset button (clear all)  
 - Data saved with `localStorage`  
 
 ## How to Use
@@ -16,24 +16,23 @@ A simple web app that lets you track daily calorie intake by adding and removing
 1. Open `index.html` in your browser.  
 2. Type a food name and the calories, then click **Add**.  
 3. To remove a food, click the **remove** button next to it.  
-4. Click **Reset Day** to start fresh.  
+4. Click **Reset Button** to start fresh.  
 
 ## How to Run Locally
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/yourname/calorie-counter.git
+   git clone https://github.com/MulwaEdward/calorie-counter.git
    ```
 2. Go into the folder and open `index.html` in your browser:
    ```bash
    cd calorie-counter
    open index.html   # on Mac
    # or double‑click index.html on Windows/Linux
-   ```
 
 ## Built With
 
-- HTML5  
+- HTML
 - Tailwindcss  
 - JavaScript  
 - `localStorage` for data persistence  
@@ -41,5 +40,5 @@ A simple web app that lets you track daily calorie intake by adding and removing
 
 ## Deployment
 
-This project is deployed on GitHub Pages (or Vercel / Netlify) so you can access it online with a link like:  
-`https://yourname.github.io/calorie-counter`
+This project is deployed on GitHub Pages, so you can access it online with a link like:  
+https://mulwaedward.github.io/calorie-counter`
