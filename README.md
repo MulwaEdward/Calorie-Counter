@@ -41,4 +41,4 @@ A simple web app that lets you track daily calorie intake by adding and removing
 ## Deployment
 
 This project is deployed on GitHub Pages, so you can access it online with a link like:  
-https://mulwaedward.github.com/calorie-counter`
+https://github.com/MulwaEdward/Calorie-Counter
