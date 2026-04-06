@@ -13,7 +13,7 @@ async function loadFoods() {
         foods = data;
         saveAndRender(); //to update list and total
     } catch (err) {
-        console.log("eeror loading foods.json:", err);
+        console.log("Error loading foods.json:", err);
     }
 }
 //run from the start

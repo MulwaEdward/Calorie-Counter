@@ -35,14 +35,15 @@ resetBtn.addEventListener("click", () => {
     renderList();
 })
 
-//save and update
-function renderList() {
+//Define, save and update
+function saveAndRender() {
     //update total
     const total = foods.reduce((sum, f) => sum + f.cal, 0);
     totalEl.textContent = `Total: ${total}(sum, f) cal`;
 
 //render list items mentioned
-    foodlist.innerHTML = foods
+   const list = document.getElementById("foodList");
+   list.innerHTML = foods
     .map(
         (f, index) =>      
         `<li class="mb-2 flex justify-between">
