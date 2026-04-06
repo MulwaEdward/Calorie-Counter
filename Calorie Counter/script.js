@@ -1,17 +1,17 @@
 //elements
 const form = document.getElementById("foodForm");
-const foodlist = document.getElementById("foodlist");
-const TotalCalories = document.getElementById("Total Calories");
-const resetbutton = document.getElementById("reset button");
+const foodList = document.getElementById("foodList");
+const totalCal = document.getElementById("totalCal");
+const resetBtn = document.getElementById("resetBtn");
 
 //Add food button
 form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = form.foodName.value.trim();
-    const calories = Number(form.foodcalories.value);
+    //e.preventDefault();
+    const name = document.getElementById("foodName").value.trim();
+    const cal = Number(document.getElementById("foodCal").value);
 
     if (name && calories >=0) {
-        foods.push({name, calories});
+        foods.push({ name, cal });
         saveAndRender();
         form.reset();
     }
