@@ -53,14 +53,14 @@ function renderList() {
     .join("")
 }
 
-//call button fetch api
-//async function loadMockFoods() {
-//     const res = await fetch ("https://jsonplaceholder.typicode.com/posts?_limit=3");
+//fetch api foods.json
+async function loadFoods() {
+    const res = await fetch ("https://jsonplaceholder.typicode.com/posts?_limit=3");
 
-//     const data = await resetbutton.json();
-//     foods = data.map((d) => ({ name: d.title.slice(0, 20), calories: 190}));
-//     saveAndRender();
-// }
+    const data = await resetbutton.json();
+    foods = data.map((d) => ({ name: d.title.slice(0, 20), calories: 190}));
+    saveAndRender();
+}
 
 
 
