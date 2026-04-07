@@ -7,18 +7,18 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
 </head>
-<body class="p-4 bg-gray-300">
+<body class="p-2 bg-gray-300 grid text-center justify-center border-lg rounded">
     <h1 class="text-3xl font-bold mb-4">Calorie Counter</h1>
     <!--How it will appear-->
     <form id="foodForm" class="mb-4 flex gap-2">
-        <input type="text" id="foodName" placeholder="Food name" class="px-3 py-2 border" required />
-        <input type="text" id="foodCal" placeholder="Calories" class="px-3 py-2 border" required />
+        <input type="text" id="foodName" placeholder="Food name" class="px-3 py-2 border"/>
+        <input type="text" id="foodCal" placeholder="Calories" class="px-3 py-2 border"/>
         <button type="submit" class="px-4 py-2 bg-blue-400 text-white rounded">Add</button>
     </form>
 
     <ul id="foodlist" class="list-disc pl-6 mb-3"></ul>
     <p id="totalCal" class="text-lg font-semibold">Total: 0 cal</p>
-    <button id="resetBtn" class="px-6 py-4 bg-green-500 text-white rounded mt-4">Reset button</button>
+    <button id="resetBtn" class="px-3 py-2 bg-green-400 text-white rounded mt-4">Reset button</button>
 
     <script src="script.js"></script>
 </body>
