@@ -1,20 +1,5 @@
-//json
 [
-{ "name": "Chapati", "cal": 130 },
-{ "name": "Githeri", "cal": 40 }
+  { "name": "Chapati", "cal": 130 },
+  { "name": "Githeri", "cal": 40 },
+  { "name": "Ugali", "cal": 150 }
 ]
-
-let foods = [];
-//load foods from JSON file
-async function loadFoods() {
-    try {
-        const res = await fetch("foods.json");
-        const data = await res.json();
-        foods = data;
-        saveAndRender(); //to update list and total
-    } catch (err) {
-        console.log("Error loading foods.json:", err);
-    }
-}
-//run from the start
-loadFoods();
