@@ -31,13 +31,13 @@ function saveAndRender() {
 form.addEventListener('submit', (e) => {
   e.preventDefault();
   const name = document.getElementById('foodName').value.trim();
+
   const cal = Number(document.getElementById('foodCal').value);
-  
-  if (name && cal >= 0) {
-    foods.push({ name, cal });
-    saveAndRender();
-    form.reset();
-  }
+if (name && cal >= 0 && !isNaN(cal)) {
+  foods.push({ name, cal });
+  saveAndRender();
+  form.reset();
+}
 });
 
 // Remove food
